@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Tomato Plan",
+    "slug": "tomato-plan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffe5e5"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tomatoplan.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffe5e5"
+      },
+      "package": "com.tomatoplan.app"
+    },
+    "web": {},
+    "scheme": "tomatoplan",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "color": "#ff4757"
+        }
+      ]
+    ]
+  }
+}
+

@@ -1,0 +1,40 @@
+{
+  "name": "tomato-plan",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@insforge/sdk": "^1.0.7",
+    "@react-native-async-storage/async-storage": "1.21.0",
+    "@react-native-community/datetimepicker": "^7.6.0",
+    "axios": "^1.6.0",
+    "expo": "~50.0.0",
+    "expo-av": "~13.10.0",
+    "expo-constants": "~15.4.6",
+    "expo-linking": "~6.2.2",
+    "expo-notifications": "~0.27.0",
+    "expo-router": "~3.4.10",
+    "expo-status-bar": "~1.11.1",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-native": "0.73.6",
+    "react-native-paper": "^5.11.0",
+    "react-native-safe-area-context": "~4.8.0",
+    "react-native-screens": "~3.29.0",
+    "react-native-url-polyfill": "^3.0.0",
+    "react-native-web": "~0.19.6"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@types/react": "~18.2.0",
+    "babel-plugin-module-resolver": "^5.0.0",
+    "patch-package": "^8.0.1",
+    "typescript": "^5.0.0"
+  },
+  "private": true
+}
