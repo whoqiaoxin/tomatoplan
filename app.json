@@ -32,7 +32,14 @@
           "color": "#ff4757"
         }
       ]
-    ]
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "c448d117-63d8-42e3-935f-1843461a80ae"
+      }
+    }
   }
 }
-
